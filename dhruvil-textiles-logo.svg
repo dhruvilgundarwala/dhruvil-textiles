@@ -1,0 +1,18 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">Dhruvil Textiles</title>
+  <desc id="desc">Indigo and gold woven-thread emblem with Dhruvil Textiles wordmark.</desc>
+  <rect width="1200" height="500" fill="#FAF8F3"/>
+  <g transform="translate(95 80)">
+    <rect x="0" y="0" width="340" height="340" rx="52" fill="#172A52"/>
+    <path d="M92 78h96c61 0 104 41 104 92v0c0 52-43 92-104 92H92z" fill="none" stroke="#E5BD72" stroke-width="18" stroke-linejoin="round"/>
+    <path d="M125 103v134M161 103v134M197 103v134M233 112v116" stroke="#FAF8F3" stroke-width="8" stroke-linecap="round" opacity=".9"/>
+    <path d="M82 133h192M82 169h206M82 205h192" stroke="#E5BD72" stroke-width="7" stroke-linecap="round" opacity=".92"/>
+    <path d="M82 246c35 21 69 31 103 31 35 0 67-10 101-31" fill="none" stroke="#E5BD72" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <g fill="#172A52">
+    <text x="500" y="235" font-family="Georgia, 'Times New Roman', serif" font-size="82" letter-spacing="5">DHRUVIL</text>
+    <path d="M505 267h576" stroke="#C59A4A" stroke-width="3"/>
+    <text x="505" y="330" font-family="Arial, Helvetica, sans-serif" font-size="34" letter-spacing="14" fill="#596579">TEXTILES</text>
+  </g>
+  <circle cx="1090" cy="267" r="5" fill="#C59A4A"/>
+</svg>
