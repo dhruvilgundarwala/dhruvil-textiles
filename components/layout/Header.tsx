@@ -45,7 +45,7 @@ export function Header({ theme = "dark" }: { theme?: "dark" | "light" }) {
                     {/* Logo */}
                     <Link href="/" className="flex-shrink-0 relative z-50">
                         <Image
-                            src="/logo.jpg"
+                            src="/logo.png"
                             alt="Dhruvil Textiles Logo"
                             width={120}
                             height={80}

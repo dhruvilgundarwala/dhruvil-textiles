@@ -32,7 +32,7 @@ export default function AboutPage() {
                     <div className="grid md:grid-cols-2 gap-16 items-center">
                         <Reveal className="h-full">
                             <div className="bg-white aspect-[4/5] rounded-sm flex items-center justify-center relative overflow-hidden h-full shadow-xl border border-neutral-200">
-                                <img src="/logo.jpg" alt="Dhruvil Textiles Logo" className="w-3/4 h-auto object-contain p-8" />
+                                <img src="/logo.png" alt="Dhruvil Textiles Logo" className="w-3/4 h-auto object-contain p-8" />
                             </div>
                         </Reveal>
                         <div>
